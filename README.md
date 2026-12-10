@@ -29,7 +29,7 @@ Detailed topic-by-topic progress lives in the **[Revision Tracker](TRACKER.md)**
 
 - [ ] System Design
 - [ ] Java — ✅ basics, ✅ collections, ✅ concurrency & async, ✅ [Spring Boot](02-languages/java/06-spring-boot/README.md) (lean, unexecuted) · ⏳ JVM/GC, ⏳ Maven/Gradle
-- [ ] Python
+- [ ] Python — ✅ [closures, decorators & wrappers](02-languages/python/02-decorators-and-wrappers/README.md) (5 notes, code run on 3.11) · rest planned: see the [topic list](02-languages/python/README.md)
 - [ ] Node.js
 - [ ] DSA
 
@@ -45,6 +45,7 @@ Other points:
 - Blocks **without** the `// Run:` marker are **illustrations** (fragments, config, or multi-file code such as the Spring samples). They are not meant to be run as-is.
 - The output printed under a runnable block was captured from a real run on JDK 21. Results that depend on timing or threads (race-condition counters, speed comparisons) differ from run to run; the note says when.
 - **Not executed:** the [Spring Boot notes](02-languages/java/06-spring-boot/README.md) and some short snippets in the concurrency primer are marked as unexecuted.
+- **Python** blocks use the same idea: a block whose first line is `# Run: name.py` is a complete single-file script (standard library only unless the note says otherwise). Run all of a note's blocks with [`tools/run-python-blocks.py`](tools/run-python-blocks.py) (`--fill` rewrites the output shown under each block from a real run).
 - To run every runnable block in a note at once, use [`tools/run-java-blocks.py`](tools/run-java-blocks.py). It reports only failures, and a couple of blocks fail on purpose (an `OutOfMemoryError` demo and a `System.exit` demo).
 
 ## Conventions
