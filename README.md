@@ -29,7 +29,7 @@ Detailed topic-by-topic progress lives in the **[Revision Tracker](TRACKER.md)**
 
 - [ ] System Design
 - [ ] Java — ✅ basics, ✅ collections, ✅ concurrency & async, ✅ [Spring Boot](02-languages/java/06-spring-boot/README.md) (lean, unexecuted) · ⏳ JVM/GC, ⏳ Maven/Gradle
-- [ ] Python — ✅ [closures, decorators & wrappers](02-languages/python/02-decorators-and-wrappers/README.md) (5 notes, code run on 3.11) · rest planned: see the [topic list](02-languages/python/README.md)
+- [ ] Python — ✅ [closures, decorators & wrappers](02-languages/python/02-decorators-and-wrappers/README.md) (5 notes, code run on 3.11) · ✅ [OOP & typing](02-languages/python/04-oop-and-typing/README.md) · ✅ [threads, processes & futures](02-languages/python/06-threads-and-processes/README.md) · ✅ [asyncio](02-languages/python/07-asyncio/README.md) · rest planned: see the [topic list](02-languages/python/README.md)
 - [ ] Node.js
 - [ ] DSA
 
