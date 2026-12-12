@@ -7,11 +7,11 @@ Each note will follow the same shape as the [Java notes](../java/README.md): *an
 
 **Depth legend:** 🔥 deep (interview-critical, write in full) · ⚡ skim (you know it; only traps and modern twists) · 🤖 AI-flavoured
 
-## Sections (2, 4, 6, 7 and 15 written; the rest planned)
+## Sections (1, 2, 4, 6, 7 and 15 written; the rest planned)
 
 | # | Section | Depth | Topics |
 |---|---------|-------|--------|
-| 1 | **Core language, fast pass** | ⚡ | data model & dunder methods · mutable vs immutable, references, shallow/deep copy · `str`/`bytes`/Unicode · exceptions (`raise from`, `ExceptionGroup`, `except*`) · comprehensions · `*args/**kwargs`, keyword-only, positional-only · mutable default arg and late-binding traps |
+| 1 | ✅ **[Core language, fast pass](01-core-language/README.md)** (1 note) | ⚡ | **date/time & timezones (`zoneinfo`, ISO-8601, monotonic vs wall clock)** · data model & dunder methods · mutable vs immutable, references, shallow/deep copy · `str`/`bytes`/Unicode · exceptions (`raise from`, `ExceptionGroup`, `except*`) · comprehensions · `*args/**kwargs`, keyword-only, positional-only · mutable default arg and late-binding traps |
 | 2 | ✅ **[Closures, decorators & wrappers](02-decorators-and-wrappers/README.md)** (5 notes) | 🔥 | closures & `nonlocal` · decorators from scratch · `functools.wraps` · decorators **with arguments** · class-based decorators · stacking order · `functools` (`partial`, `lru_cache`, `cache`, `cached_property`, `singledispatch`, `total_ordering`) · decorating `async` functions · real wrappers: **retry/backoff, timing, rate limit, cache, auth guard, idempotency** · `ParamSpec` to type decorators · how FastAPI/pytest/Flask use decorators |
 | 3 | **Iterators, generators & context managers** | 🔥 | iterator protocol · generators, `yield from`, send/close · lazy pipelines · `itertools` · `async` generators · `contextlib` (`@contextmanager`, `ExitStack`, `suppress`, `asynccontextmanager`) · generators as streaming for LLM tokens / large files |
 | 4 | ✅ **[Senior-grade OOP & typing](04-oop-and-typing/README.md)** (6 notes, incl. plain Python OOP fundamentals) | 🔥 | type hints (`Optional`, `Sequence`, `Mapping`, `Callable`, `Literal`, `Final`, `Self`, `Annotated`) · `TypeVar` & **PEP 695 generics** (`def f[T](x: T)`, `type` alias) · `Protocol` (structural) vs `abc.ABC` + `@abstractmethod` (nominal): **when to choose which** · `TypedDict`, `NamedTuple` · `@dataclass(frozen=True, slots=True, kw_only=True)` · `enum.Enum`/`IntEnum`/`StrEnum`/`auto` for domain modelling · `@override`, `@final` · composition vs inheritance · MRO & `super()` · `__slots__` · mypy/pyright: what they do and don't prove |

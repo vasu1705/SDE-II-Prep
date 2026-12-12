@@ -4,6 +4,8 @@
 
 Four topics that backend deep-dive rounds probe (especially for Java/Spring roles). Each becomes its own note later; this page is the task list with starting hints.
 
+> **New:** Complete **[SQL Mastery Track](sql-mastery/README.md)** (4 concept notes + runnable [`master-script.sql`](sql-mastery/master-script.sql): data types, M:N association tables, joins, `COALESCE`/`NULLIF`, subqueries/CTEs/windows, and indexing/`EXPLAIN`).
+
 | # | Topic | Status |
 |---|-------|--------|
 | 1 | [Order Management System schema](#1-order-management-system-schema) | ☐ |
