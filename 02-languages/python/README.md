@@ -7,7 +7,7 @@ Each note will follow the same shape as the [Java notes](../java/README.md): *an
 
 **Depth legend:** 🔥 deep (interview-critical, write in full) · ⚡ skim (you know it; only traps and modern twists) · 🤖 AI-flavoured
 
-## Sections (2, 4, 6 and 7 written; the rest planned)
+## Sections (2, 4, 6, 7 and 15 written; the rest planned)
 
 | # | Section | Depth | Topics |
 |---|---------|-------|--------|
@@ -25,7 +25,7 @@ Each note will follow the same shape as the [Java notes](../java/README.md): *an
 | 12 | **Modern Python 3.10 → 3.14** | 🔥 | `match` statement · `X \| None` · walrus · `ExceptionGroup` · `TaskGroup` · PEP 695 generics · `tomllib` · f-string upgrades · free-threading · experimental JIT · 3.14: deferred annotations, **template strings (t-strings)**, `concurrent.interpreters` · "what to adopt first" |
 | 13 | **Testing with pytest** | 🔥 | fixtures (scope, `yield`, `conftest.py`) · `parametrize` · mocking: `unittest.mock`, `patch` (**patch where it's used**), `monkeypatch`, `pytest-mock` · testing async code (`pytest-asyncio`/`anyio`) · testing FastAPI (`TestClient`, dependency overrides) · mocking LLM/HTTP calls (`respx`, fakes) · property-based testing (`hypothesis`) · coverage · test pyramid |
 | 14 | **Tooling, packaging & production hygiene** | ⚡ | `uv`, venv, `pyproject.toml`, lockfiles · `ruff`, `mypy`/`pyright`, pre-commit · logging (`logging`, `structlog`), config & secrets (12-factor) · Docker for Python · observability basics |
-| 15 | **Design patterns & LLD in Python** | 🔥 | Pythonic patterns: strategy as a function, decorator, observer, factory, DI with `Protocol`, registry via `__init_subclass__` · SOLID in Python · LLD problems (rate limiter, LRU, task scheduler) re-done idiomatically · plugs into [04-low-level-design](../../04-low-level-design/README.md) |
+| 15 | ✅ **[Design patterns & LLD in Python](15-design-patterns-and-lld/README.md)** (1 note) | 🔥 | Pythonic patterns: strategy as a function, decorator, observer, factory, DI with `Protocol`, registry via `__init_subclass__` · SOLID in Python · LLD problems (rate limiter, LRU, task scheduler) re-done idiomatically · plugs into [04-low-level-design](../../04-low-level-design/README.md) |
 | 16 | **Descriptors, metaclasses & magic** | ⚡ | descriptor protocol (how `property`/methods/`dataclass` work) · `__getattr__`/`__getattribute__` · `__init_subclass__` · metaclasses (when *not* to) · how ORMs/Pydantic/Enums use them |
 | 17 | **Gotchas & "what happens if…"** | 🔥 | puzzlers: mutable defaults, late-binding closures, `is` vs `==`, `+=` on lists in tuples, GIL myths, generator exhaustion, `async` forgotten `await`, shared state across forked workers |
 | 18 | **SQL & databases from Python** | later | `sqlite3`, SQLAlchemy 2.0 (Core/ORM), sessions & transactions, N+1, Alembic migrations, async drivers (`asyncpg`), query practice; links to [05-databases](../../05-databases/README.md) |
